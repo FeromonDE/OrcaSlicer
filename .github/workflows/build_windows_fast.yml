@@ -117,7 +117,8 @@ jobs:
         uses: actions/cache/save@v6
         with:
           path: ${{ github.workspace }}/deps/build/OrcaSlicer_dep
-          key: windows-x64-clang-cache-orcaslicer_deps-build-${{ hashFiles('deps/**') }}
+          # Reuse the pre-build key; deps/build now contains large generated files.
+          key: ${{ steps.deps_cache.outputs.cache-primary-key }}
 
       - name: Install NSIS
         shell: pwsh
