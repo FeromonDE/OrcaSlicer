@@ -3,6 +3,7 @@ name: Build and publish OrcaSlicer 2.5.3 signed-host Windows x64
 # Installer-only release build for the official upstream v2.5.3 merge, with signed Bambu host.
 # Runs on this workflow file or manual dispatch, not ordinary source pushes.
 # Retain the per-printer persistent Storage Cache scope fix (44f8ce91fad0).
+# Retry 2.5.3 with pinned MinHook full clone and a stable dependency cache key.
 on:
   push:
     branches:
