@@ -950,7 +950,8 @@ if (WIN32)
         FetchContent_Declare(minhook
             GIT_REPOSITORY https://github.com/TsudaKageyu/minhook.git
             GIT_TAG 8af6b4acae5a9388fd742b56fa79ece89d96f823
-            GIT_SHALLOW TRUE
+            # A pinned historical commit requires a full clone.
+            GIT_SHALLOW FALSE
         )
         FetchContent_MakeAvailable(minhook)
         target_link_libraries(libslic3r_gui minhook)
