@@ -4,6 +4,7 @@ name: Build and publish OrcaSlicer 2.5.4 signed-host Windows x64
 # Runs on this workflow file or manual dispatch, not ordinary source pushes.
 # Retain the per-printer persistent Storage Cache scope fix (44f8ce91fad0).
 # Retain the pinned MinHook full clone and stable dependency cache key.
+# Build requested: 2026-12-20, v2.5.4 installer-only release.
 on:
   push:
     branches:
